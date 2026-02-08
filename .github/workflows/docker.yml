@@ -45,4 +45,4 @@ jobs:
           push: true
           tags: | #(1)
             v3lody/actionsdockernodeapp:latest
-            ghcr.io/v3lody/actionsdockernodeapp:latest
+            ghcr.io/v3lody/actionsdockernodeapp:latest 
